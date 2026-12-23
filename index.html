@@ -1,10 +1,65 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
     <head>
-        <title>My first website</title>
+        <meta charset="UTF-8">
+        <meta name="viewport"
+        content="width=device-width,initial-scale=1.0">
+        <title>Fasion Hub - online Shopping</title>
+        <link rel="stylesheet" href="style.css">
     </head>
     <body>
-        <h1>Hellow world!</h1>
-        <p>My first website.</p>
+        <header>
+            <div class="logo">Fasion <span>Hub.</span></div>
+
+            <nav>
+                <a herf="#home">Home</a>
+                <a herf="#products">products</a>
+                <a herf="#about">About</a>
+                <a herf="#contact">Contact</a>
+            </nav>
+
+            <button class="cart-button"onclick="showcart()">
+                cart (<span id="cart-count">0</span>)
+            </button>
+        </header>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="tagline">NEW COLLECTION 2027</p>
+                <h1>Discover Your<br>Unique style</h1>
+                <p>Upgrade your  wardrope with the latest fashion trends.</p>
+                <a herf="#products"class="shop-button">Shop Now </a>
+            </div>
+        </section>
+        <section class="produts-section"id="products">
+            <h2>Our Collection</h2>
+            <p class="subtitle">Find your perfect fasion style</p>
+            <input
+            type="text"
+            id="search"
+            placeholder="search products..."
+            oninput="searchProducts()">
+            <div class="products"id="product-list"></div>
+        </section>
+        <section class="cart-section"id="cart">
+            <h3 id="total">Total: $0</h3>
+            <button class="shop-button"onclick="checkout()">Place order</button>
+        </section>
+        <section class="about" id="about">
+            <h2>About Fasion Hub</h2>
+            <p>
+                Fasion Hub is your destination for trendy,
+                stylish and affordable fasion.
+                We make shopping simple and enjoyable.
+            </p>
+        </section>
+        <section class="contact" id="contact">
+            <h2>contact Us</h2>
+            <p>Email: fasionhub@example.com</p>
+            <p>We are here to help you</p>
+        </section>
+        <footer>
+            <p>2027 Fashion Hub. All Rights Reserved.</p>
+        </footer>
+        <script scr="script.js"></script>
     </body>
 </html>
