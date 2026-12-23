@@ -18,11 +18,18 @@
                 <a herf="#contact">Contact</a>
             </nav>
 
-            <button class="cart-button"onclick="showcart()">
+           <button class="cart-button" onclick="showWishlist()">
+    ❤️ Wishlist
+</button> <button class="cart-button"onclick="showcart()">
                 cart (<span id="cart-count">0</span>)
             </button>
         </header>
-        <section class="hero" id="home">
+       <section id="wishlist">
+    <h2>❤️ My Wishlist</h2>
+    <div id="wishlist-items">
+        Your wishlist is empty.
+    </div>
+</section> <section class="hero" id="home">
             <div class="hero-content">
                 <p class="tagline">NEW COLLECTION 2027</p>
                 <h1>Discover Your<br>Unique style</h1>
@@ -32,6 +39,32 @@
         </section>
         <section class="produts-section"id="products">
             <h2>Our Collection</h2>
+            <div class="shop-controls">
+
+    <input
+        type="text"
+        id="search"
+        placeholder="🔍 Search dresses, kurtis, bags..."
+        oninput="searchProducts()"
+    >
+
+    <select id="category" onchange="filterProducts()">
+        <option value="All">All Categories</option>
+        <option value="Dresses">Dresses</option>
+        <option value="Kurtis">Kurtis</option>
+        <option value="Sarees">Sarees</option>
+        <option value="Bags">Handbags</option>
+        <option value="Footwear">Footwear</option>
+        <option value="Jewellery">Jewellery</option>
+    </select>
+
+    <select id="sort" onchange="sortProducts()">
+        <option value="default">Sort By</option>
+        <option value="low">Price: Low to High</option>
+        <option value="high">Price: High to Low</option>
+    </select>
+
+</div>
             <p class="subtitle">Find your perfect fasion style</p>
             <input
             type="text"
